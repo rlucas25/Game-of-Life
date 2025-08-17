@@ -6,6 +6,12 @@ C implementation of John Conway's **Game of Life** cellular automaton, developed
 
 ---
 
+## Demo
+
+![Conway's Game of Life Demo](demo.gif)
+
+---
+
 ## Implemented Rules
 
 At each generation, the state of every cell on the board is updated simultaneously based on its 8 neighbors (horizontal, vertical, and diagonal):
